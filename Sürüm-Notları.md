@@ -1,5 +1,3 @@
-### Startech Projesi Sürüm Notları
-
 ## Gelecek Sürüm Planları
 
 * listBox - DataGridView değişikliği.
