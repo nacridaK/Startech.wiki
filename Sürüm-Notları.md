@@ -2,6 +2,10 @@
 
 *
 
+## v0.3.5.1 - 28 Nisan 2018
+
+* İşaretler çift sağ tıkla hızlıca silinebilir.
+
 ## v0.3.5 - 21 Nisan 2018
 
 * İşaretlerin gösterildiği ListBox kaldırılıp yerine DataGridView eklendi.
