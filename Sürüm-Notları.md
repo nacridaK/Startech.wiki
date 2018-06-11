@@ -9,6 +9,7 @@
 * İşaret sınıfının Enlem ve Boylam özellikleri set edilebilir.
 * DataGridView'e yeni bir buton sütunu eklendi. Bu sütun vasıtasıyla listelenen işaretler silinebilir.
 * DataGridView'de satır başlığına tıklandığında haritada tıklanılmış işaret merkezlenir.
+* DataGridView üzerinden yeni bir İşaret eklenebilir
 
 ## v0.3.5.1 - 28 Nisan 2018
 
