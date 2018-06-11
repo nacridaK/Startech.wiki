@@ -1,6 +1,14 @@
 ## Gelecek Sürüm Planları
 
 *
+## v0.3.8 - 11 Haziran 2018
+
+* Hedef çerçeve .NET Framework 4.7.2 olarak güncellendi.
+* GMap.NET kütüphaneleri 1.8.5 sürümüne güncellendi.
+* İşaretçi tooltip'leri düzenlendi.
+* İşaret sınıfının Enlem ve Boylam özellikleri set edilebilir.
+* DataGridView'e yeni bir buton sütunu eklendi. Bu sütun vasıtasıyla listelenen işaretler silinebilir.
+* DataGridView'de satır başlığına tıklandığında haritada tıklanılmış işaret merkezlenir.
 
 ## v0.3.5.1 - 28 Nisan 2018
 
