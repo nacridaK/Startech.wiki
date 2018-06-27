@@ -1,6 +1,10 @@
 ## Gelecek Sürüm Planları
 
 *
+## v0.4 - 27 Haziran 2018
+
+* Seriport haberleşmesi eklendi. Seriport üzerinden gönderilen 8 baytlık veri (4 bayt enlem ve 4 bayt boylam) programda işlenebiliyor.
+
 ## v0.3.8 - 11 Haziran 2018
 
 * Hedef çerçeve .NET Framework 4.7.2 olarak güncellendi.
